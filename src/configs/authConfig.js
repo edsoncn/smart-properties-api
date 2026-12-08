@@ -60,11 +60,11 @@ const getTenant = (req) => {
 };
 
 const emailTransporter = nodemailer.createTransport({
-    host: 'mboxhosting.com',
-    port: 465,
+    host: constants.EMAIL_HOST,
+    port: constants.EMAIL_PORT,
     auth: {
-        user: "admin@carpinform.com",
-        pass: "8hCAdFXKHaEJwJRR"
+        user: constants.EMAIL_USER,
+        pass: constants.EMAIL_PASS
     }
 })
 
@@ -86,7 +86,7 @@ module.exports = {
     initUserData,
     getTenant,
     corsConfig,
-    secret: "smartprop-jXn2r5u8-secret-key",
+    secret: constants.SMART_PROP_SECRET,
     emailTransporter,
     generateSimplePassword
 };

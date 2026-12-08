@@ -10,5 +10,10 @@ module.exports = Object.freeze({
     SUPER_ADMIN_PASSWORD: process.env.SUPER_ADMIN_PASSWORD ?? 'admin',
     ADMIN: 'admin',
     OPERATOR: 'operator',
-    TESTER: 'tester'
+    TESTER: 'tester',
+    EMAIL_HOST: process.env.EMAIL_HOST ?? 'mboxhosting.com',
+    EMAIL_PORT: process.env.EMAIL_PORT ?? 465,
+    EMAIL_USER: process.env.EMAIL_USER ?? null,
+    EMAIL_PASS: process.env.EMAIL_PASS ?? null,
+    SMART_PROP_SECRET: process.env.SMART_PROP_SECRET ?? 'smart'
 });
